@@ -15,8 +15,11 @@
 ### 4. Follows (05/25/2019, 1 day)
   + Logged in users can follow other users
 
-### 5. Dashboard and Profile (05/26/2019, 2 days)
+### 5. Likes and Comments (05/26/2019, 1 day)
+  + Logged in users can like and comment on other users' photos
+
+### 6. Dashboard and Profile (05/28/2019, 1 days)
   + Users have a home feed of other users’ photos
   + Users have a public profile of their own photos
 
-### 6. Production README (05/28/2019, 0.5 days)
+### 7. Production README (05/29/2019, 0.5 days)
