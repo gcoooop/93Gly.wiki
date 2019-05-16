@@ -37,7 +37,7 @@
 | `updated_at`      | datetime  | not null                       |
 
 + `:followee_id`, `:follower_id` references `users`  
-+ index on `[:followee_id, :follower_id], unique: true
++ index on `[:followee_id, :follower_id], unique: true`
 
 ## `likes`
 | column name       | data type | details                        |
@@ -50,7 +50,7 @@
 
 + `:liker_id`, references `users`  
 + `:photo_id`, references `photos`  
-+ index on `[:liker_id, :photo_id], unique: true
++ index on `[:liker_id, :photo_id], unique: true`
 
 ## `comments`
 | column name       | data type | details                        |
