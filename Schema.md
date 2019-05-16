@@ -64,5 +64,5 @@
 
 + `:author_id`, references `users`  
 + `:photo_id`, references `photos`  
-+ index on `:author_id
-+ index on `:photo_id
++ index on `:author_id`
++ index on `:photo_id`
