@@ -1,6 +1,6 @@
 # MVP List
 
-93Gly, a clone of 500px, is a social media application for users to share original photographs and follow and view other users’ profiles.
+93Gly, a clone of 500px, is a social media application for users to share original photographs and follow, comment, and view other users’ photographs.
 
 ### 1. Hosting on Heroku (05/20/2019)
 
@@ -15,10 +15,11 @@
 ### 4. Follows (05/25/2019, 1 day)
   + Logged in users can follow other users
 
-### 5. Likes and Comments (05/26/2019, 1 day)
-  + Logged in users can like and comment on other users' photos
+### 5. Likes and Comments (05/26/2019, 2 days)
+  + Logged in users can like other users' photos
+  + Logged in user can create, update, and delete their own comments on other users' photos
 
-### 6. Dashboard and Profile (05/28/2019, 1 days)
+### 6. Dashboard and Profile (05/28/2019, 1 day)
   + Users have a home feed of other users’ photos
   + Users have a public profile of their own photos
 
