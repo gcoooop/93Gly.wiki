@@ -26,7 +26,22 @@
 
 + `:photographer_id` references `users`
 + index on `:photographer_id`
-  
+
+## `comments`
+| column name       | data type | details                        |
+|:------------------|:---------:|:-------------------------------|
+| `id`              | integer   | not null, primary key          |
+| `author_id`       | integer   | not null, indexed, foreign key |
+| `photo_id`        | integer   | not null, indexed, foreign key |   
+| `body`            | string    | not null                       |          
+| `created_at`      | datetime  | not null                       |
+| `updated_at`      | datetime  | not null                       |
+
++ `:author_id`, references `users`  
++ `:photo_id`, references `photos`  
++ index on `:author_id`
++ index on `:photo_id`
+
 ## `follows`
 | column name       | data type | details                        |
 |:------------------|:---------:|:-------------------------------|
@@ -52,18 +67,3 @@
 + `:liker_id`, references `users`  
 + `:photo_id`, references `photos`  
 + index on `[:liker_id, :photo_id], unique: true`
-
-## `comments`
-| column name       | data type | details                        |
-|:------------------|:---------:|:-------------------------------|
-| `id`              | integer   | not null, primary key          |
-| `author_id`       | integer   | not null, indexed, foreign key |
-| `photo_id`        | integer   | not null, indexed, foreign key |   
-| `body`            | string    | not null                       |          
-| `created_at`      | datetime  | not null                       |
-| `updated_at`      | datetime  | not null                       |
-
-+ `:author_id`, references `users`  
-+ `:photo_id`, references `photos`  
-+ index on `:author_id`
-+ index on `:photo_id`
