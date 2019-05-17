@@ -41,17 +41,20 @@
         21: {
             id: 21,
             authorId: 2,
-            body: "EXCELLENT PHOTOGRAPH, NEIGHBOR!"
+            body: "EXCELLENT PHOTOGRAPH, NEIGHBOR!",
+            likeIds = [1]
         },
         22: {
             id: 22,
             authorId: 1,
-            body: "Thanks martian687! I took this from my backyard!"
+            body: "Thanks martian687! I took this from my backyard!",
+            likeIds = [2]
         },
         23: {
             id: 23,
             authorId: 2,
-            body: "QUITE THE PHOTOGRAPH, NEIGHBOR!"
+            body: "QUITE THE PHOTOGRAPH, NEIGHBOR!",
+            likeIds = [1]
         }
     }
   },
@@ -60,9 +63,8 @@
   },
   errors: {
     login: ["Invalid username/password"],
-    signup: <renders errors from a failed user creation>,
-    uploadPhoto: <renders errors from a failed photo upload>,
-    comment: <renders errors from a failed comments controller action>
+    signup: ["Username cannot be blank"],
+    comment: ["Body cannot be blank"]
   },
   session: { currentUserId: 1 }
 }
