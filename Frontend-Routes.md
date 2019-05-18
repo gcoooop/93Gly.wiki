@@ -17,7 +17,7 @@ The following routes will take the place of the "main component".
 + `/users`
   + `UsersIndex`
     + `UsersIndexItem`
-        + `UsersFollow`
+      + `UsersFollow`
 + `/users/:id`
   + `UsersShow`
     + `UsersFollow`
@@ -25,16 +25,17 @@ The following routes will take the place of the "main component".
       + `PhotosIndexItem`
       + `PhotosLike`
 + `/manage`
-    + `PhotosIndex`
-        + `PhotosIndexItem`
-    + `EditPhotoForm`
-    + `CreatePhotoForm`
+  + `PhotosIndex`
+    + `PhotosIndexItem`
+      + `EditPhotoForm`
+      + `CreatePhotoForm`
 + `/photos`
   + `PhotosIndex`
-      + `PhotosIndexItem`
-        + `PhotosLike`
+    + `PhotosIndexItem`
+      + `PhotosLike`
 + `/photos/:id`
   + `PhotosShow`
     + `PhotosLike`
-  + `CommentsIndex`
-    + `CommentsIndexItem`
+    + `CreateCommentForm`
+    + `CommentsIndex`
+      + `CommentsIndexItem`
