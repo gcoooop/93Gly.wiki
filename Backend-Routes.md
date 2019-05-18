@@ -18,7 +18,7 @@
 + `GET /api/photos` - returns photos
 + `GET /api/photos/:id` - returns a photo
 + `POST /api/photos` - creates a photo
-+ `EDIT /api/photos/:id/edit` - edits a photo (the actual image is not editable)
++ `PATCH /api/photos/:id` - edits a photo (the actual image is not editable)
 + `DELETE /api/photos/:id` - remove a photo
 
 ### `comments`
