@@ -21,18 +21,21 @@
         11: {
             id: 11,
             photoUrl: "https://imageurl.com/photo/1.jpg",
+            caption: "Andromeda Galaxy (M31)"
             likerIds: [1, 2],
             commentIds: [21, 22]
         },
         12: {
             id: 12,
             photoUrl: "https://imageurl.com/photo/2.jpg",
+            caption: "Dumbbell Nebula (M27)"
             likerIds: [2],
             commentIds: [23]
         },
         13: {
             id: 13,
             photoUrl: "https://imageurl.com/photo/3.jpg",
+            caption: "EARTH"
             likerIds: [1],
             commentIds: []
         }
