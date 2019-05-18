@@ -62,7 +62,9 @@
     }
   },
   ui: {
-    TBD...
+    modal: {
+        modalType: "POST_PHOTO"
+    }
   },
   errors: {
     login: ["Invalid username/password"],
