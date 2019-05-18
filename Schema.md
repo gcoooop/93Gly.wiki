@@ -59,7 +59,6 @@
 | column name       | data type | details                        |
 |:------------------|:---------:|:-------------------------------|
 | `id`              | integer   | not null, primary key          |
-| `likable_type`    | string    | not null, polymorphic          |
 | `liker_id`        | integer   | not null, indexed, foreign key |
 | `photo_id`        | integer   | not null, indexed, foreign key |             
 | `created_at`      | datetime  | not null                       |
