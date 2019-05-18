@@ -10,36 +10,29 @@ The following routes will take the place of the "main component".
 
 + `/`
   + `Splash`
-  
 + `/login`
   + `SessionForm`
-  
 + `/signup`
   + `SessionForm`
-  
 + `/users`
   + `UsersIndex`
     + `UsersIndexItem`
         + `UsersFollow`
-    
 + `/users/:id`
   + `UsersShow`
     + `UsersFollow`
   + `PhotosIndex`
       + `PhotosIndexItem`
       + `PhotosLike`
-      
-+ `/users/manage`
++ `/manage`
     + `PhotosIndex`
         + `PhotosIndexItem`
     + `EditPhotoForm`
     + `CreatePhotoForm`
-  
 + `/photos`
   + `PhotosIndex`
       + `PhotosIndexItem`
         + `PhotosLike`
-      
 + `/photos/:id`
   + `PhotosShow`
     + `PhotosLike`
