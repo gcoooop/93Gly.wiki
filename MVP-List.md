@@ -16,7 +16,7 @@
   + Logged in users can follow other users
 
 ### 5. Likes and Comments (05/26/2019, 2 days)
-  + Logged in users can like comments and other users' photos 
+  + Logged in users can like other users' photos 
   + Logged in user can create, update, and delete their own comments on other users' photos
 
 ### 6. Dashboard and Profile (05/28/2019, 1 day)
