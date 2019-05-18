@@ -34,5 +34,3 @@
 ### `likes`
 + `POST /api/photos/:photo_id/likes` - like a photo
 + `DELETE /api/photos/:photo_id/likes` - unlike a photo
-+ `POST /api/comments/:comment_id/likes` - like a comment
-+ `DELETE /api/comments/:comment_id/likes` - unlike a comment
