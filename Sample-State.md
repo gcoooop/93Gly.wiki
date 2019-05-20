@@ -64,8 +64,7 @@
     }
   },
   errors: {
-    login: ["Invalid username/password"],
-    signup: ["Username cannot be blank"],
+    session: ["Invalid username/password"],
     comment: ["Body cannot be blank"]
   },
   session: { currentUserId: 1 }
