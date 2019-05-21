@@ -19,7 +19,6 @@
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
-| `photo_url`          | string    | not null                       |
 | `caption`            | string    |                                |
 | `photographer_id`    | integer   | not null, indexed, foreign key |
 | `created_at`         | datetime  | not null                       |
@@ -27,6 +26,7 @@
 
 + `:photographer_id` references `users`
 + index on `:photographer_id`
++ has_one_attached :photo
 
 ## `comments`
 | column name       | data type | details                        |
