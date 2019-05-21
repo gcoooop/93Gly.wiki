@@ -27,7 +27,7 @@
 
 + `:photographer_id` references `users`
 + index on `:photographer_id`
-+ has_one_attached :photo
++ has_one_attached `:photo`
 
 ## `comments`
 | column name       | data type | details                        |
