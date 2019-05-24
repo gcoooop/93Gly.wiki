@@ -20,7 +20,6 @@
     posts: {
         11: {
             id: 11,
-            photoUrl: "https://imageurl.com/photo/1.jpg",
             title: "Andromeda Galaxy (M31)",
             caption: "A four-pane mosaic with 20 hours of integration time, DSLR",
             likerIds: [1, 2],
@@ -28,7 +27,6 @@
         },
         12: {
             id: 12,
-            photoUrl: "https://imageurl.com/photo/2.jpg",
             title: "Dumbbell Nebula (M27)",
             caption: "Two hours of integration, Orion Atlas GEM, ASI290MM, f/5 130mm, 30-second subs",
             likerIds: [2],
@@ -36,7 +34,6 @@
         },
         13: {
             id: 13,
-            photoUrl: "https://imageurl.com/photo/3.jpg",
             title: "EARTH",
             caption: "WONDERFUL!",
             likerIds: [1],
