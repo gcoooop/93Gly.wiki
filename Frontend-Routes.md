@@ -23,22 +23,22 @@ The following routes will take the place of the "main component".
     + `UsersFollow`
     + `FollowersIndex` (modal)
     + `FollowingIndex` (modal)
-  + `PhotosIndex`
-      + `PhotosIndexItem`
-      + `PhotosLike`
+  + `PostIndex`
+      + `PostIndexItem`
+      + `PostLike`
 + `/manage`
-  + `PhotosIndex`
-    + `PhotosIndexItem`
-      + `EditPhotoForm`
-  + `CreatePhotoForm` (modal)
-+ `/photos`
-  + `PhotosIndex`
-    + `PhotosIndexItem`
-      + `PhotosLike`
-+ `/photos/:id`
-  + `PhotosShow`
+  + `PostIndex`
+    + `PostIndexItem`
+  + `EditPostForm`
+  + `CreatePostForm` (modal)
++ `/posts`
+  + `PostIndex`
+    + `PostIndexItem`
+      + `PostLike`
++ `/posts/:id`
+  + `PostShow`
     + `LikersIndex` (modal)
-    + `PhotosLike`
+    + `PostLike`
     + `CreateCommentForm`
     + `CommentsIndex`
       + `CommentsIndexItem`
